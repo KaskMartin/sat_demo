@@ -41,6 +41,7 @@ The application will start on `http://localhost:8000`
 
 - **GET /health** - Health check endpoint that returns 200 OK
 - **GET /satellites/tallinn** - Get list of satellites visible around Tallinn (paginated, default 50 per page)
+- **GET /satellites/tallinn/kml** - Export satellites as KML file for Google Maps (altitude < 1500km, 45° radius)
 - **GET /docs** - Interactive API documentation (Swagger UI)
 - **GET /redoc** - Alternative API documentation
 
@@ -105,3 +106,34 @@ Expected response:
 **Query Parameters:**
 - `page` (optional): Page number, starts from 1 (default: 1)
 - `page_size` (optional): Number of satellites per page, max 100 (default: 50)
+
+### KML Export Endpoint
+```bash
+# Export satellites as KML file (filtered by altitude and angle)
+curl -o satellites_filtered.kml http://localhost:8000/satellites/tallinn/kml
+```
+
+**Filtering Criteria:**
+- **Altitude**: Only satellites below 1500km (more likely to be visible)
+- **Search Radius**: 45 degrees (only satellites directly overhead)
+- **No Pagination**: Includes all satellites meeting the criteria
+
+**How to use the KML file:**
+1. Download the KML file using the endpoint above
+2. Go to [Google Maps](https://maps.google.com)
+3. Click on the menu (☰) and select "Your places"
+4. Click on "Maps" tab and then "Create Map"
+5. Click "Import" and upload your KML file
+6. The satellites will appear as markers on the map
+
+**KML Features:**
+- Tallinn location marked with a red circle
+- Satellites marked with colored circles based on launch date:
+  - 🔴 Red: 1980 and earlier (oldest satellites)
+  - 🟠 Orange: 1981-1990
+  - 🟡 Yellow: 1991-2000
+  - 🟢 Green: 2001-2010
+  - 🔵 Blue: 2011-2020
+  - 🟣 Purple: 2021 and later (newest satellites)
+  - ⚫ Gray: Satellites with unknown launch date
+- Click on any satellite marker to see detailed information

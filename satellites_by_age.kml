@@ -1,0 +1,1325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Satellites around Tallinn - 2025-08-27 16:48:40 UTC</name>
+    <description>Satellites visible around Tallinn, Estonia. Generated on 2025-08-27 16:48:40 UTC</description>
+    
+    <!-- Tallinn location marker -->
+    <Placemark>
+      <name>Tallinn, Estonia</name>
+      <description>Observer location</description>
+      <Point>
+        <coordinates>24.753574,59.436962,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    
+    <!-- Satellite markers -->
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 126<br/>
+        <b>International Designator:</b> 1961-015L<br/>
+        <b>Launch Date:</b> 1961-06-29<br/>
+        <b>Altitude:</b> 725.4 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 66.316400°<br/>
+        <b>Longitude:</b> 8.405600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>8.4056,66.3164,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 148<br/>
+        <b>International Designator:</b> 1961-015AJ<br/>
+        <b>Launch Date:</b> 1961-06-29<br/>
+        <b>Altitude:</b> 774.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 62.922800°<br/>
+        <b>Longitude:</b> 56.280400°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>56.2804,62.9228,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 150<br/>
+        <b>International Designator:</b> 1961-015AL<br/>
+        <b>Launch Date:</b> 1961-06-29<br/>
+        <b>Altitude:</b> 921.2 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 44.594800°<br/>
+        <b>Longitude:</b> 64.227000°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>64.227,44.5948,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 159<br/>
+        <b>International Designator:</b> 1961-015AV<br/>
+        <b>Launch Date:</b> 1961-06-29<br/>
+        <b>Altitude:</b> 1490.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 49.125300°<br/>
+        <b>Longitude:</b> -33.251500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-33.2515,49.1253,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 261<br/>
+        <b>International Designator:</b> 1961-015CH<br/>
+        <b>Launch Date:</b> 1961-06-29<br/>
+        <b>Altitude:</b> 854.4 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 43.925700°<br/>
+        <b>Longitude:</b> -7.930400°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-7.9304,43.9257,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 262<br/>
+        <b>International Designator:</b> 1961-015CJ<br/>
+        <b>Launch Date:</b> 1961-06-29<br/>
+        <b>Altitude:</b> 752.3 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 62.080000°<br/>
+        <b>Longitude:</b> -16.150500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-16.1505,62.08,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 335<br/>
+        <b>International Designator:</b> 1961-015DM<br/>
+        <b>Launch Date:</b> 1961-06-29<br/>
+        <b>Altitude:</b> 826.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 63.479300°<br/>
+        <b>Longitude:</b> 56.882300°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>56.8823,63.4793,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 337<br/>
+        <b>International Designator:</b> 1961-015DP<br/>
+        <b>Launch Date:</b> 1961-06-29<br/>
+        <b>Altitude:</b> 935.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 59.843800°<br/>
+        <b>Longitude:</b> 73.829600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>73.8296,59.8438,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 537<br/>
+        <b>International Designator:</b> 1961-015FW<br/>
+        <b>Launch Date:</b> 1961-06-29<br/>
+        <b>Altitude:</b> 897.1 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 34.413900°<br/>
+        <b>Longitude:</b> 7.683800°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>7.6838,34.4139,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 544<br/>
+        <b>International Designator:</b> 1961-015GD<br/>
+        <b>Launch Date:</b> 1961-06-29<br/>
+        <b>Altitude:</b> 927.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 64.532200°<br/>
+        <b>Longitude:</b> 62.356300°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>62.3563,64.5322,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 645<br/>
+        <b>International Designator:</b> 1961-015GW<br/>
+        <b>Launch Date:</b> 1961-06-29<br/>
+        <b>Altitude:</b> 1555.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 64.932400°<br/>
+        <b>Longitude:</b> 13.123700°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>13.1237,64.9324,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR R/B</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 703<br/>
+        <b>International Designator:</b> 1963-049A<br/>
+        <b>Launch Date:</b> 1963-12-05<br/>
+        <b>Altitude:</b> 1077.5 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 88.618200°<br/>
+        <b>Longitude:</b> 20.707500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>20.7075,88.6182,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 715<br/>
+        <b>International Designator:</b> 1963-049E<br/>
+        <b>Launch Date:</b> 1963-12-05<br/>
+        <b>Altitude:</b> 1008.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 43.589200°<br/>
+        <b>Longitude:</b> 31.956600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>31.9566,43.5892,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 753<br/>
+        <b>International Designator:</b> 1963-049F<br/>
+        <b>Launch Date:</b> 1963-12-05<br/>
+        <b>Altitude:</b> 1079.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 59.273500°<br/>
+        <b>Longitude:</b> 26.818800°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>26.8188,59.2735,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>EXPLORER 22</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 899<br/>
+        <b>International Designator:</b> 1964-064A<br/>
+        <b>Launch Date:</b> 1964-10-10<br/>
+        <b>Altitude:</b> 965.3 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 34.151400°<br/>
+        <b>Longitude:</b> 32.761100°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>32.7611,34.1514,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>CALSPHERE 1</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 900<br/>
+        <b>International Designator:</b> 1964-063C<br/>
+        <b>Launch Date:</b> 1964-10-06<br/>
+        <b>Altitude:</b> 968.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 60.982200°<br/>
+        <b>Longitude:</b> 17.046900°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>17.0469,60.9822,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>OPS 6582 (TRANSIT 5B-5)</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 965<br/>
+        <b>International Designator:</b> 1964-083D<br/>
+        <b>Launch Date:</b> 1964-12-13<br/>
+        <b>Altitude:</b> 1030.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 80.883700°<br/>
+        <b>Longitude:</b> -27.906500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-27.9065,80.8837,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>GGSE 2</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 1244<br/>
+        <b>International Designator:</b> 1965-016B<br/>
+        <b>Launch Date:</b> 1965-03-09<br/>
+        <b>Altitude:</b> 903.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 61.415200°<br/>
+        <b>Longitude:</b> 1.721500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>1.7215,61.4152,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>OPS 4682 (SNAPSHOT)</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 1314<br/>
+        <b>International Designator:</b> 1965-027A<br/>
+        <b>Launch Date:</b> 1965-04-03<br/>
+        <b>Altitude:</b> 1321.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 67.159800°<br/>
+        <b>Longitude:</b> -47.927200°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-47.9272,67.1598,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>EXPLORER 27</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 1328<br/>
+        <b>International Designator:</b> 1965-032A<br/>
+        <b>Launch Date:</b> 1965-04-29<br/>
+        <b>Altitude:</b> 1292.4 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 31.787700°<br/>
+        <b>Longitude:</b> 9.510700°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>9.5107,31.7877,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>OPS 4682 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 1399<br/>
+        <b>International Designator:</b> 1965-027E<br/>
+        <b>Launch Date:</b> 1965-04-03<br/>
+        <b>Altitude:</b> 1277.3 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 86.473900°<br/>
+        <b>Longitude:</b> 145.272500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>145.2725,86.4739,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>DELTA 1 R/B</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 1433<br/>
+        <b>International Designator:</b> 1965-051B<br/>
+        <b>Launch Date:</b> 1965-07-02<br/>
+        <b>Altitude:</b> 670.4 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 64.796300°<br/>
+        <b>Longitude:</b> -6.139100°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-6.1391,64.7963,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>TEMPSAT 1</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 1512<br/>
+        <b>International Designator:</b> 1965-065E<br/>
+        <b>Launch Date:</b> 1965-08-13<br/>
+        <b>Altitude:</b> 1147.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 85.423300°<br/>
+        <b>Longitude:</b> -15.296100°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-15.2961,85.4233,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>CALSPHERE 4(A)</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 1520<br/>
+        <b>International Designator:</b> 1965-065H<br/>
+        <b>Launch Date:</b> 1965-08-13<br/>
+        <b>Altitude:</b> 1159.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 85.766400°<br/>
+        <b>Longitude:</b> 75.730900°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>75.7309,85.7664,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 80</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 1570<br/>
+        <b>International Designator:</b> 1965-070A<br/>
+        <b>Launch Date:</b> 1965-09-03<br/>
+        <b>Altitude:</b> 1537.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 53.737200°<br/>
+        <b>Longitude:</b> 72.621100°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>72.6211,53.7372,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 84</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 1574<br/>
+        <b>International Designator:</b> 1965-070E<br/>
+        <b>Launch Date:</b> 1965-09-03<br/>
+        <b>Altitude:</b> 1539.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 54.317200°<br/>
+        <b>Longitude:</b> 2.413200°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>2.4132,54.3172,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SL-8 R/B</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 1589<br/>
+        <b>International Designator:</b> 1965-073F<br/>
+        <b>Launch Date:</b> 1965-09-18<br/>
+        <b>Altitude:</b> 1541.5 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 55.982400°<br/>
+        <b>Longitude:</b> -24.734900°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-24.7349,55.9824,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SL-8 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 1618<br/>
+        <b>International Designator:</b> 1965-073K<br/>
+        <b>Launch Date:</b> 1965-09-18<br/>
+        <b>Altitude:</b> 1726.3 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 54.921900°<br/>
+        <b>Longitude:</b> 33.693400°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>33.6934,54.9219,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SCOUT X-4 R/B</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 1739<br/>
+        <b>International Designator:</b> 1965-093B<br/>
+        <b>Launch Date:</b> 1965-11-19<br/>
+        <b>Altitude:</b> 738.2 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 57.234900°<br/>
+        <b>Longitude:</b> 42.249600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>42.2496,57.2349,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>OV1-5 R/B</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 2123<br/>
+        <b>International Designator:</b> 1966-025C<br/>
+        <b>Launch Date:</b> 1966-03-30<br/>
+        <b>Altitude:</b> 982.1 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 30.501200°<br/>
+        <b>Longitude:</b> 15.432300°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>15.4323,30.5012,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SCOUT A DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 2140<br/>
+        <b>International Designator:</b> 1966-005C<br/>
+        <b>Launch Date:</b> 1966-01-28<br/>
+        <b>Altitude:</b> 1290.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 78.222000°<br/>
+        <b>Longitude:</b> 3.286200°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>3.2862,78.222,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SCOUT A R/B</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 2180<br/>
+        <b>International Designator:</b> 1966-041B<br/>
+        <b>Launch Date:</b> 1966-05-19<br/>
+        <b>Altitude:</b> 866.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 66.999200°<br/>
+        <b>Longitude:</b> 27.527200°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>27.5272,66.9992,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SCOUT A DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 2353<br/>
+        <b>International Designator:</b> 1966-024C<br/>
+        <b>Launch Date:</b> 1966-03-26<br/>
+        <b>Altitude:</b> 1049.3 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 67.504300°<br/>
+        <b>Longitude:</b> -17.214800°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-17.2148,67.5043,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>OPS 6073 (DMSP 4A F2)</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 2669<br/>
+        <b>International Designator:</b> 1967-010A<br/>
+        <b>Launch Date:</b> 1967-02-08<br/>
+        <b>Altitude:</b> 807.3 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 57.564200°<br/>
+        <b>Longitude:</b> -17.677000°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-17.677,57.5642,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>TIMATION 1</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 2847<br/>
+        <b>International Designator:</b> 1967-053E<br/>
+        <b>Launch Date:</b> 1967-05-31<br/>
+        <b>Altitude:</b> 888.8 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 47.236800°<br/>
+        <b>Longitude:</b> 51.508100°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>51.5081,47.2368,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>OPS 4947 (TRANSIT 17)</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 2965<br/>
+        <b>International Designator:</b> 1967-092A<br/>
+        <b>Launch Date:</b> 1967-09-25<br/>
+        <b>Altitude:</b> 1048.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 52.524000°<br/>
+        <b>Longitude:</b> -16.739400°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-16.7394,52.524,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SCOUT A DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 2989<br/>
+        <b>International Designator:</b> 1966-005F<br/>
+        <b>Launch Date:</b> 1966-01-28<br/>
+        <b>Altitude:</b> 845.2 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 49.033800°<br/>
+        <b>Longitude:</b> 67.213600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>67.2136,49.0338,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>DELTA 1 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 3051<br/>
+        <b>International Designator:</b> 1967-114C<br/>
+        <b>Launch Date:</b> 1967-11-10<br/>
+        <b>Altitude:</b> 1408.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 64.529100°<br/>
+        <b>Longitude:</b> -31.663800°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-31.6638,64.5291,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 3125<br/>
+        <b>International Designator:</b> 1961-015HY<br/>
+        <b>Launch Date:</b> 1961-06-29<br/>
+        <b>Altitude:</b> 1390.0 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 61.662900°<br/>
+        <b>Longitude:</b> -21.112100°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-21.1121,61.6629,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 203</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 3129<br/>
+        <b>International Designator:</b> 1968-011A<br/>
+        <b>Launch Date:</b> 1968-02-20<br/>
+        <b>Altitude:</b> 1195.4 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 65.219400°<br/>
+        <b>Longitude:</b> 88.289800°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>88.2898,65.2194,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SL-8 R/B</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 3131<br/>
+        <b>International Designator:</b> 1968-011B<br/>
+        <b>Launch Date:</b> 1968-02-20<br/>
+        <b>Altitude:</b> 1192.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 50.409000°<br/>
+        <b>Longitude:</b> -14.918000°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-14.918,50.409,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>OPS 4078 (DMSP 4B F2)</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 3510<br/>
+        <b>International Designator:</b> 1968-092A<br/>
+        <b>Launch Date:</b> 1968-10-23<br/>
+        <b>Altitude:</b> 789.0 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 76.102000°<br/>
+        <b>Longitude:</b> -8.068200°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-8.0682,76.102,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SL-8 R/B</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 3577<br/>
+        <b>International Designator:</b> 1968-106B<br/>
+        <b>Launch Date:</b> 1968-11-30<br/>
+        <b>Altitude:</b> 1170.1 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 31.057700°<br/>
+        <b>Longitude:</b> 10.982200°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>10.9822,31.0577,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 249 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 3584<br/>
+        <b>International Designator:</b> 1968-091S<br/>
+        <b>Launch Date:</b> 1968-10-20<br/>
+        <b>Altitude:</b> 566.4 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 61.868700°<br/>
+        <b>Longitude:</b> 53.697900°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>53.6979,61.8687,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SL-8 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 3749<br/>
+        <b>International Designator:</b> 1965-020EU<br/>
+        <b>Launch Date:</b> 1965-03-15<br/>
+        <b>Altitude:</b> 1256.2 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 48.683700°<br/>
+        <b>Longitude:</b> 4.266100°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>4.2661,48.6837,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 249 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 3911<br/>
+        <b>International Designator:</b> 1968-091BP<br/>
+        <b>Launch Date:</b> 1968-10-20<br/>
+        <b>Altitude:</b> 610.5 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 62.997300°<br/>
+        <b>Longitude:</b> 6.549900°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>6.5499,62.9973,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>DELTA 1 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 3974<br/>
+        <b>International Designator:</b> 1968-069E<br/>
+        <b>Launch Date:</b> 1968-08-16<br/>
+        <b>Altitude:</b> 1454.0 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 69.646500°<br/>
+        <b>Longitude:</b> -42.881700°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-42.8817,69.6465,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 4028<br/>
+        <b>International Designator:</b> 1961-015JQ<br/>
+        <b>Launch Date:</b> 1961-06-29<br/>
+        <b>Altitude:</b> 722.1 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 57.143000°<br/>
+        <b>Longitude:</b> -23.161200°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-23.1612,57.143,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SL-8 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 4084<br/>
+        <b>International Designator:</b> 1969-070C<br/>
+        <b>Launch Date:</b> 1969-08-13<br/>
+        <b>Altitude:</b> 734.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 73.951200°<br/>
+        <b>Longitude:</b> -4.531100°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-4.5311,73.9512,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 304</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 4138<br/>
+        <b>International Designator:</b> 1969-091A<br/>
+        <b>Launch Date:</b> 1969-10-21<br/>
+        <b>Altitude:</b> 734.8 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 42.805000°<br/>
+        <b>Longitude:</b> -4.303500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>-4.3035,42.805,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+  </Document>
+</kml>

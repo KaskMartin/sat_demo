@@ -1,0 +1,1875 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Satellites around Tallinn - 2025-08-27 17:06:01 UTC</name>
+    <description>Satellites visible around Tallinn, Estonia. Generated on 2025-08-27 17:06:01 UTC</description>
+    
+    <!-- Tallinn location marker -->
+    <Placemark>
+      <name>Tallinn, Estonia</name>
+      <description>Observer location</description>
+      <Point>
+        <coordinates>24.753574,59.436962,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    
+    <!-- Satellite markers -->
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 128<br/>
+        <b>International Designator:</b> 1961-015N<br/>
+        <b>Launch Date:</b> 1961-06-29<br/>
+        <b>Altitude:</b> 890.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 64.764800°<br/>
+        <b>Longitude:</b> 26.612900°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>26.6129,64.7648,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THOR ABLESTAR DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 1943<br/>
+        <b>International Designator:</b> 1961-015HT<br/>
+        <b>Launch Date:</b> 1961-06-29<br/>
+        <b>Altitude:</b> 813.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 58.699100°<br/>
+        <b>Longitude:</b> 24.772900°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>24.7729,58.6991,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 249 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 3583<br/>
+        <b>International Designator:</b> 1968-091R<br/>
+        <b>Launch Date:</b> 1968-10-20<br/>
+        <b>Altitude:</b> 815.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 61.808100°<br/>
+        <b>Longitude:</b> 26.137900°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>26.1379,61.8081,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THORAD AGENA D DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 4209<br/>
+        <b>International Designator:</b> 1969-082BY<br/>
+        <b>Launch Date:</b> 1969-09-30<br/>
+        <b>Altitude:</b> 905.2 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 58.782900°<br/>
+        <b>Longitude:</b> 36.601200°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>36.6012,58.7829,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>NOAA 1</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 4793<br/>
+        <b>International Designator:</b> 1970-106A<br/>
+        <b>Launch Date:</b> 1970-12-11<br/>
+        <b>Altitude:</b> 1476.0 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 63.363300°<br/>
+        <b>Longitude:</b> 25.456500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>25.4565,63.3633,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 400</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 5050<br/>
+        <b>International Designator:</b> 1971-020A<br/>
+        <b>Launch Date:</b> 1971-03-18<br/>
+        <b>Altitude:</b> 1012.8 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 62.092100°<br/>
+        <b>Longitude:</b> 19.181900°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>19.1819,62.0921,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SL-8 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 5778<br/>
+        <b>International Designator:</b> 1971-114C<br/>
+        <b>Launch Date:</b> 1971-12-17<br/>
+        <b>Altitude:</b> 597.5 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 62.938500°<br/>
+        <b>Longitude:</b> 19.859300°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>19.8593,62.9385,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 249 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 6752<br/>
+        <b>International Designator:</b> 1968-091CJ<br/>
+        <b>Launch Date:</b> 1968-10-20<br/>
+        <b>Altitude:</b> 733.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 62.251400°<br/>
+        <b>Longitude:</b> 33.442400°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>33.4424,62.2514,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 620</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 6988<br/>
+        <b>International Designator:</b> 1973-104D<br/>
+        <b>Launch Date:</b> 1973-12-19<br/>
+        <b>Altitude:</b> 1489.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 67.220400°<br/>
+        <b>Longitude:</b> 29.636900°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>29.6369,67.2204,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THORAD DELTA 1 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 8394<br/>
+        <b>International Designator:</b> 1974-089BW<br/>
+        <b>Launch Date:</b> 1974-11-15<br/>
+        <b>Altitude:</b> 1497.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 63.370900°<br/>
+        <b>Longitude:</b> 6.627600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>6.6276,63.3709,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 794</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 8610<br/>
+        <b>International Designator:</b> 1976-008D<br/>
+        <b>Launch Date:</b> 1976-01-28<br/>
+        <b>Altitude:</b> 1496.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 68.055400°<br/>
+        <b>Longitude:</b> 17.907000°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>17.907,68.0554,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 970 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 10572<br/>
+        <b>International Designator:</b> 1977-121P<br/>
+        <b>Launch Date:</b> 1977-12-21<br/>
+        <b>Altitude:</b> 864.5 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 64.014600°<br/>
+        <b>Longitude:</b> 15.789600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>15.7896,64.0146,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>OPS 1292</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 11852<br/>
+        <b>International Designator:</b> 1980-052C<br/>
+        <b>Launch Date:</b> 1980-06-18<br/>
+        <b>Altitude:</b> 1337.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 58.371000°<br/>
+        <b>Longitude:</b> 38.762800°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>38.7628,58.371,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SL-8 R/B</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 11870<br/>
+        <b>International Designator:</b> 1980-056B<br/>
+        <b>Launch Date:</b> 1980-07-01<br/>
+        <b>Altitude:</b> 772.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 64.352000°<br/>
+        <b>Longitude:</b> 18.201900°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>18.2019,64.352,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 1238</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 12138<br/>
+        <b>International Designator:</b> 1981-003A<br/>
+        <b>Launch Date:</b> 1981-01-16<br/>
+        <b>Altitude:</b> 980.5 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 52.726700°<br/>
+        <b>Longitude:</b> 28.873400°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>28.8734,52.7267,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SL-8 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 12404<br/>
+        <b>International Designator:</b> 1980-022C<br/>
+        <b>Launch Date:</b> 1980-03-17<br/>
+        <b>Altitude:</b> 725.5 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 64.164500°<br/>
+        <b>Longitude:</b> 28.076500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>28.0765,64.1645,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SL-8 R/B</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 13618<br/>
+        <b>International Designator:</b> 1982-102B<br/>
+        <b>Launch Date:</b> 1982-10-19<br/>
+        <b>Altitude:</b> 981.8 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 64.761700°<br/>
+        <b>Longitude:</b> 15.155600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>15.1556,64.7617,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SL-8 R/B</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 14451<br/>
+        <b>International Designator:</b> 1983-108B<br/>
+        <b>Launch Date:</b> 1983-10-26<br/>
+        <b>Altitude:</b> 999.1 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 59.402300°<br/>
+        <b>Longitude:</b> 32.834400°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>32.8344,59.4023,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THORAD DELTA 1 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 14475<br/>
+        <b>International Designator:</b> 1974-089ER<br/>
+        <b>Launch Date:</b> 1974-11-15<br/>
+        <b>Altitude:</b> 1383.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 60.193900°<br/>
+        <b>Longitude:</b> 10.826500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>10.8265,60.1939,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 970 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 15559<br/>
+        <b>International Designator:</b> 1977-121BM<br/>
+        <b>Launch Date:</b> 1977-12-21<br/>
+        <b>Altitude:</b> 1038.0 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 52.788200°<br/>
+        <b>Longitude:</b> 26.801600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>26.8016,52.7882,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 1670</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 15930<br/>
+        <b>International Designator:</b> 1985-064A<br/>
+        <b>Launch Date:</b> 1985-08-01<br/>
+        <b>Altitude:</b> 947.2 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 64.622100°<br/>
+        <b>Longitude:</b> 27.472400°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>27.4724,64.6221,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 1721</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 16454<br/>
+        <b>International Designator:</b> 1986-002F<br/>
+        <b>Launch Date:</b> 1986-01-09<br/>
+        <b>Altitude:</b> 1482.3 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 56.453700°<br/>
+        <b>Longitude:</b> 24.992700°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>24.9927,56.4537,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>ARIANE 1 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 17203<br/>
+        <b>International Designator:</b> 1986-019BF<br/>
+        <b>Launch Date:</b> 1986-02-22<br/>
+        <b>Altitude:</b> 963.5 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 54.826200°<br/>
+        <b>Longitude:</b> 25.920600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>25.9206,54.8262,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>OSCAR 14 (UOSAT 3)</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 20437<br/>
+        <b>International Designator:</b> 1990-005B<br/>
+        <b>Launch Date:</b> 1990-01-22<br/>
+        <b>Altitude:</b> 782.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 57.362200°<br/>
+        <b>Longitude:</b> 31.736700°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>31.7367,57.3622,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>DELTA 1 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 21295<br/>
+        <b>International Designator:</b> 1975-052AG<br/>
+        <b>Launch Date:</b> 1975-06-12<br/>
+        <b>Altitude:</b> 1122.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 61.842400°<br/>
+        <b>Longitude:</b> 37.319200°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>37.3192,61.8424,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SL-8 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 21406<br/>
+        <b>International Designator:</b> 1991-009BV<br/>
+        <b>Launch Date:</b> 1991-02-12<br/>
+        <b>Altitude:</b> 1444.3 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 63.660800°<br/>
+        <b>Longitude:</b> 13.409800°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>13.4098,63.6608,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 2198</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 22035<br/>
+        <b>International Designator:</b> 1992-042B<br/>
+        <b>Launch Date:</b> 1992-07-13<br/>
+        <b>Altitude:</b> 1423.2 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 51.886300°<br/>
+        <b>Longitude:</b> 19.235600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>19.2356,51.8863,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 2199</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 22036<br/>
+        <b>International Designator:</b> 1992-042C<br/>
+        <b>Launch Date:</b> 1992-07-13<br/>
+        <b>Altitude:</b> 1437.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 63.805500°<br/>
+        <b>Longitude:</b> 38.989500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>38.9895,63.8055,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SL-16 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 22379<br/>
+        <b>International Designator:</b> 1992-093BU<br/>
+        <b>Launch Date:</b> 1992-12-25<br/>
+        <b>Altitude:</b> 914.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 62.243300°<br/>
+        <b>Longitude:</b> 36.894000°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>36.894,62.2433,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>SL-14 R/B</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 23447<br/>
+        <b>International Designator:</b> 1994-086G<br/>
+        <b>Launch Date:</b> 1994-12-26<br/>
+        <b>Altitude:</b> 1428.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 64.290300°<br/>
+        <b>Longitude:</b> 13.935500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>13.9355,64.2903,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>PICOSAT 3</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 26091<br/>
+        <b>International Designator:</b> 2000-004J<br/>
+        <b>Launch Date:</b> 2000-01-27<br/>
+        <b>Altitude:</b> 693.0 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 57.562900°<br/>
+        <b>Longitude:</b> 32.396300°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>32.3963,57.5629,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>CZ-4 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 26338<br/>
+        <b>International Designator:</b> 1999-057HX<br/>
+        <b>Launch Date:</b> 1999-10-14<br/>
+        <b>Altitude:</b> 789.0 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 63.743000°<br/>
+        <b>Longitude:</b> 30.249100°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>30.2491,63.743,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>DMSP 5D-2 F11 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 28312<br/>
+        <b>International Designator:</b> 1991-082Z<br/>
+        <b>Launch Date:</b> 1991-11-28<br/>
+        <b>Altitude:</b> 823.5 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 54.956100°<br/>
+        <b>Longitude:</b> 27.428100°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>27.4281,54.9561,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>FENGYUN 1C DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 29776<br/>
+        <b>International Designator:</b> 1999-025BS<br/>
+        <b>Launch Date:</b> 1999-05-10<br/>
+        <b>Altitude:</b> 891.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 57.015000°<br/>
+        <b>Longitude:</b> 23.067000°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>23.067,57.015,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>FENGYUN 1C DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 30036<br/>
+        <b>International Designator:</b> 1999-025NM<br/>
+        <b>Launch Date:</b> 1999-05-10<br/>
+        <b>Altitude:</b> 806.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 57.195300°<br/>
+        <b>Longitude:</b> 23.893600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>23.8936,57.1953,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>FENGYUN 1C DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 30143<br/>
+        <b>International Designator:</b> 1999-025SY<br/>
+        <b>Launch Date:</b> 1999-05-10<br/>
+        <b>Altitude:</b> 925.5 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 61.628200°<br/>
+        <b>Longitude:</b> 31.114400°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>31.1144,61.6282,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>FENGYUN 1C DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 30199<br/>
+        <b>International Designator:</b> 1999-025VG<br/>
+        <b>Launch Date:</b> 1999-05-10<br/>
+        <b>Altitude:</b> 822.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 55.865900°<br/>
+        <b>Longitude:</b> 20.703500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>20.7035,55.8659,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>FENGYUN 1C DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 31522<br/>
+        <b>International Designator:</b> 1999-025BXM<br/>
+        <b>Launch Date:</b> 1999-05-10<br/>
+        <b>Altitude:</b> 886.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 55.227900°<br/>
+        <b>Longitude:</b> 16.955300°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>16.9553,55.2279,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 2251 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 34064<br/>
+        <b>International Designator:</b> 1993-036KB<br/>
+        <b>Launch Date:</b> 1993-06-16<br/>
+        <b>Altitude:</b> 760.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 56.717100°<br/>
+        <b>Longitude:</b> 30.954500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>30.9545,56.7171,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 2251 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 35432<br/>
+        <b>International Designator:</b> 1993-036AKA<br/>
+        <b>Launch Date:</b> 1993-06-16<br/>
+        <b>Altitude:</b> 573.0 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 57.561200°<br/>
+        <b>Longitude:</b> 30.761500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>30.7615,57.5612,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>DMSP 5D-3 F18 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 36100<br/>
+        <b>International Designator:</b> 2009-057F<br/>
+        <b>Launch Date:</b> 2009-10-18<br/>
+        <b>Altitude:</b> 806.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 58.068100°<br/>
+        <b>Longitude:</b> 13.903900°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>13.9039,58.0681,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/green-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 2251 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 36470<br/>
+        <b>International Designator:</b> 1993-036BBV<br/>
+        <b>Launch Date:</b> 1993-06-16<br/>
+        <b>Altitude:</b> 610.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 62.992900°<br/>
+        <b>Longitude:</b> 27.584300°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>27.5843,62.9929,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 2251 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 37988<br/>
+        <b>International Designator:</b> 1993-036BQP<br/>
+        <b>Launch Date:</b> 1993-06-16<br/>
+        <b>Altitude:</b> 703.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 55.182800°<br/>
+        <b>Longitude:</b> 21.961100°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>21.9611,55.1828,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>YAOGAN 17B</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 39240<br/>
+        <b>International Designator:</b> 2013-046B<br/>
+        <b>Launch Date:</b> 2013-09-01<br/>
+        <b>Altitude:</b> 1096.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 61.097800°<br/>
+        <b>Longitude:</b> 10.366200°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>10.3662,61.0978,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/blue-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 1867 COOLANT</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 39674<br/>
+        <b>International Designator:</b> 1987-060AM<br/>
+        <b>Launch Date:</b> 1987-07-10<br/>
+        <b>Altitude:</b> 793.4 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 55.084300°<br/>
+        <b>Longitude:</b> 20.949800°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>20.9498,55.0843,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>BREEZE-KM R/B</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 39764<br/>
+        <b>International Designator:</b> 2014-028D<br/>
+        <b>Launch Date:</b> 2014-05-23<br/>
+        <b>Altitude:</b> 1491.2 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 62.992000°<br/>
+        <b>Longitude:</b> 19.836100°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>19.8361,62.992,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/blue-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 1275 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 39961<br/>
+        <b>International Designator:</b> 1981-053PD<br/>
+        <b>Launch Date:</b> 1981-04-25<br/>
+        <b>Altitude:</b> 902.3 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 54.755400°<br/>
+        <b>Longitude:</b> 21.092700°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>21.0927,54.7554,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>METEOR 2-5 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 40214<br/>
+        <b>International Designator:</b> 1979-095CM<br/>
+        <b>Launch Date:</b> 1979-10-31<br/>
+        <b>Altitude:</b> 797.1 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 64.145200°<br/>
+        <b>Longitude:</b> 22.006800°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>22.0068,64.1452,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>DMSP 5D-2 F13 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 40612<br/>
+        <b>International Designator:</b> 1995-015FK<br/>
+        <b>Launch Date:</b> 1995-03-24<br/>
+        <b>Altitude:</b> 782.4 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 58.196400°<br/>
+        <b>Longitude:</b> 22.830400°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>22.8304,58.1964,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>NOAA 16 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 41233<br/>
+        <b>International Designator:</b> 2000-055EN<br/>
+        <b>Launch Date:</b> 2000-09-21<br/>
+        <b>Altitude:</b> 862.1 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 56.330600°<br/>
+        <b>Longitude:</b> 31.719900°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>31.7199,56.3306,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>USA 274</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 42058<br/>
+        <b>International Designator:</b> 2017-011A<br/>
+        <b>Launch Date:</b> 2017-03-01<br/>
+        <b>Altitude:</b> 1093.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 61.450600°<br/>
+        <b>Longitude:</b> 13.114900°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>13.1149,61.4506,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/blue-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>USA 274 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 42065<br/>
+        <b>International Designator:</b> 2017-011B<br/>
+        <b>Launch Date:</b> 2017-03-01<br/>
+        <b>Altitude:</b> 1095.1 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 61.598800°<br/>
+        <b>Longitude:</b> 13.724900°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>13.7249,61.5988,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/blue-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>DMSP 5D-2 F13 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 42259<br/>
+        <b>International Designator:</b> 1995-015FZ<br/>
+        <b>Launch Date:</b> 1995-03-24<br/>
+        <b>Altitude:</b> 777.3 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 53.580800°<br/>
+        <b>Longitude:</b> 24.176800°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>24.1768,53.5808,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>DMSP 5D-2 F13 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 42295<br/>
+        <b>International Designator:</b> 1995-015HM<br/>
+        <b>Launch Date:</b> 1995-03-24<br/>
+        <b>Altitude:</b> 703.3 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 62.092900°<br/>
+        <b>Longitude:</b> 33.723500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>33.7235,62.0929,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>DMSP 5D-2 F13 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 42325<br/>
+        <b>International Designator:</b> 1995-015JT<br/>
+        <b>Launch Date:</b> 1995-03-24<br/>
+        <b>Altitude:</b> 775.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 57.566800°<br/>
+        <b>Longitude:</b> 29.349600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>29.3496,57.5668,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/yellow-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>METEOR 2-11 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 42454<br/>
+        <b>International Designator:</b> 1984-072Q<br/>
+        <b>Launch Date:</b> 1984-07-05<br/>
+        <b>Altitude:</b> 899.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 53.912600°<br/>
+        <b>Longitude:</b> 19.901300°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>19.9013,53.9126,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>THORAD AGENA D DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 42553<br/>
+        <b>International Designator:</b> 1970-025TK<br/>
+        <b>Launch Date:</b> 1970-04-08<br/>
+        <b>Altitude:</b> 1312.1 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 51.177200°<br/>
+        <b>Longitude:</b> 18.216000°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>18.216,51.1772,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>CZ-4B DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 43660<br/>
+        <b>International Designator:</b> 2018-081D<br/>
+        <b>Launch Date:</b> 2018-10-24<br/>
+        <b>Altitude:</b> 926.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 59.663300°<br/>
+        <b>Longitude:</b> 19.933100°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>19.9331,59.6633,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/blue-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>CZ-2D DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 44603<br/>
+        <b>International Designator:</b> 2016-068C<br/>
+        <b>Launch Date:</b> 2016-11-11<br/>
+        <b>Altitude:</b> 1056.3 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 61.573000°<br/>
+        <b>Longitude:</b> 22.550400°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>22.5504,61.573,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/blue-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>CZ-4C DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 44617<br/>
+        <b>International Designator:</b> 2018-034J<br/>
+        <b>Launch Date:</b> 2018-04-10<br/>
+        <b>Altitude:</b> 1064.5 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 62.004400°<br/>
+        <b>Longitude:</b> 16.184300°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>16.1843,62.0044,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/blue-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>ONEWEB-0033</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 45142<br/>
+        <b>International Designator:</b> 2020-008M<br/>
+        <b>Launch Date:</b> 2020-02-06<br/>
+        <b>Altitude:</b> 1231.4 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 61.128200°<br/>
+        <b>Longitude:</b> 38.291600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>38.2916,61.1282,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/blue-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>ONEWEB-0095</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 45436<br/>
+        <b>International Designator:</b> 2020-020N<br/>
+        <b>Launch Date:</b> 2020-03-21<br/>
+        <b>Altitude:</b> 1225.1 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 53.563700°<br/>
+        <b>Longitude:</b> 23.996500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>23.9965,53.5637,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/blue-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>ONEWEB-0042</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 45441<br/>
+        <b>International Designator:</b> 2020-020T<br/>
+        <b>Launch Date:</b> 2020-03-21<br/>
+        <b>Altitude:</b> 1225.1 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 52.118300°<br/>
+        <b>Longitude:</b> 24.123100°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>24.1231,52.1183,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/blue-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>ONEWEB-0034</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 45454<br/>
+        <b>International Designator:</b> 2020-020AG<br/>
+        <b>Launch Date:</b> 2020-03-21<br/>
+        <b>Altitude:</b> 1227.8 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 64.787900°<br/>
+        <b>Longitude:</b> 22.350400°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>22.3504,64.7879,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/blue-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>NIMBUS 2 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 47186<br/>
+        <b>International Designator:</b> 2018-084CU<br/>
+        <b>Launch Date:</b> 2018-10-29<br/>
+        <b>Altitude:</b> 1134.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 52.469600°<br/>
+        <b>Longitude:</b> 29.204000°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>29.204,52.4696,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/blue-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>CZ-4C R/B</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 49123<br/>
+        <b>International Designator:</b> 2021-079B<br/>
+        <b>Launch Date:</b> 2021-09-07<br/>
+        <b>Altitude:</b> 630.6 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 58.463700°<br/>
+        <b>Longitude:</b> 32.093600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>32.0936,58.4637,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>NOAA 17 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 49482<br/>
+        <b>International Designator:</b> 2002-032DL<br/>
+        <b>Launch Date:</b> 2002-06-24<br/>
+        <b>Altitude:</b> 552.0 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 59.889400°<br/>
+        <b>Longitude:</b> 17.473300°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>17.4733,59.8894,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/green-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>CZ-6A DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 54954<br/>
+        <b>International Designator:</b> 2022-151ST<br/>
+        <b>Launch Date:</b> 2022-11-11<br/>
+        <b>Altitude:</b> 694.9 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 58.371600°<br/>
+        <b>Longitude:</b> 34.283700°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>34.2837,58.3716,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>CZ-6A DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 56626<br/>
+        <b>International Designator:</b> 2022-151AFA<br/>
+        <b>Launch Date:</b> 2022-11-11<br/>
+        <b>Altitude:</b> 828.7 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 61.970600°<br/>
+        <b>Longitude:</b> 17.204500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>17.2045,61.9706,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>STARLINK-5977</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 56791<br/>
+        <b>International Designator:</b> 2023-078AA<br/>
+        <b>Launch Date:</b> 2023-05-31<br/>
+        <b>Altitude:</b> 583.2 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 58.841100°<br/>
+        <b>Longitude:</b> 23.982100°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>23.9821,58.8411,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>QIANFAN-27</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 61560<br/>
+        <b>International Designator:</b> 2024-185J<br/>
+        <b>Launch Date:</b> 2024-10-15<br/>
+        <b>Altitude:</b> 816.4 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 62.775300°<br/>
+        <b>Longitude:</b> 34.835700°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>34.8357,62.7753,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>ONEWEB-0690</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 61598<br/>
+        <b>International Designator:</b> 2024-188E<br/>
+        <b>Launch Date:</b> 2024-10-20<br/>
+        <b>Altitude:</b> 1227.3 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 60.788600°<br/>
+        <b>Longitude:</b> 23.046200°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>23.0462,60.7886,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 970 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 65013<br/>
+        <b>International Designator:</b> 1977-121EA<br/>
+        <b>Launch Date:</b> 1977-12-21<br/>
+        <b>Altitude:</b> 1013.3 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 61.427600°<br/>
+        <b>Longitude:</b> 31.966500°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>31.9665,61.4276,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>COSMOS 970 DEB</name>
+      <description>
+        <![CDATA[
+        <b>Satellite Information:</b><br/>
+        <b>NORAD ID:</b> 65014<br/>
+        <b>International Designator:</b> 1977-121EB<br/>
+        <b>Launch Date:</b> 1977-12-21<br/>
+        <b>Altitude:</b> 1116.5 km<br/>
+        <b>Category:</b> ANY<br/>
+        <b>Latitude:</b> 60.451000°<br/>
+        <b>Longitude:</b> 16.703600°
+        ]]>
+      </description>
+      <Point>
+        <coordinates>16.7036,60.451,0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+    </Placemark>
+  </Document>
+</kml>
